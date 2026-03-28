@@ -1,0 +1,51 @@
+.main-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ffcd94;
+    padding: 12px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    z-index: 1100;
+    /* efect ușor de umbră */
+}
+
+.logo-area-layout {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.logo-layout {
+    height: 100px;
+    width: 100px;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 50px;
+}
+
+.nav-link {
+    color: #3c2c47;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+    transform: translateY(-3px);
+}
+
+.nav-link.active {
+    font-weight: bold;
+    text-decoration: underline;
+    color: #a4568d;
+    /* mov accentuat pentru activ */
+}

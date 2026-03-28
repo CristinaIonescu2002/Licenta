@@ -1,0 +1,361 @@
+/* Purple button */
+.purple-simple-btn {
+
+    background-color: #3c2c47;
+    color: #F5F5F5;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    margin: 20px 5px;
+    font-size: 20px;
+    width: 50%;
+    place-self: center;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.purple-simple-btn:hover {
+    background-color: #4e3b61;
+    transform: translateY(-3px);
+}
+
+/* Paws */
+.paw {
+    position: absolute;
+    width: 80px;
+    z-index: -1
+}
+
+.paw1 {
+    top: 20%;
+    left: 7%;
+    transform: rotate(146.03deg);
+}
+
+.paw2 {
+    top: 50%;
+    left: 5%;
+    transform: rotate(140.07deg);
+}
+
+.paw3 {
+    top: 75%;
+    left: 14%;
+    transform: rotate(140.26deg);
+}
+
+.paw4 {
+    top: 75%;
+    left: 80%;
+    transform: rotate(50.26deg);
+}
+
+.paw5 {
+    top: 50%;
+    left: 89%;
+    transform: rotate(50.07deg);
+}
+
+.paw6 {
+    top: 20%;
+    left: 87%;
+    transform: rotate(56.03deg);
+}
+
+
+/* Writing boxez */
+
+.box {
+    background-color: #ffcd94;
+    padding: 40px 78px 78px;
+    border-radius: 30px;
+    width: 756px;
+    height: 650px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    position: relative;
+}
+
+.box-h2 {
+    margin-top: 40px;
+    margin-bottom: 30px;
+    font-size: 48px;
+    color: #3c2c47;
+}
+
+.box-input {
+    display: block;
+    margin: 20px auto;
+    padding: 14px 18px;
+    font-size: 25px;
+    width: 95%;
+    border: none;
+    border-radius: 30px;
+    background-color: #fff;
+}
+
+/* inputs */
+.form-group {
+    position: relative;
+    width: 95%;
+    margin: 20px auto;
+    transition: margin 0.2s ease;
+}
+
+.form-group:has(input:focus),
+.form-group:has(input:not(:placeholder-shown)) {
+    margin: 35px auto 20px;
+}
+
+.form-group input {
+    width: 100%;
+    /* padding: 10px 15px 15px 15px; */
+    padding: 5px 20px 5px 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 30px;
+    background-color: rgba(255, 255, 255, 0.9);
+    outline: none;
+}
+
+.form-group label {
+    position: absolute;
+    left: 20px;
+    top: 5px;
+    font-size: 20px;
+    color: #aaa;
+    pointer-events: none;
+    transition: 0.2s ease all;
+    background-color: transparent;
+    padding: 0 6px;
+    border-radius: 10px;
+}
+
+.form-group input:focus+label,
+.form-group input:not(:placeholder-shown)+label,
+.form-group input:valid+label,
+.form-group label.filled {
+    top: -30px;
+    font-size: 20px;
+    color: #3c2c47;
+}
+
+.form-group:has(textarea:focus),
+.form-group:has(textarea:not(:placeholder-shown)) {
+    margin: 35px auto 20px;
+}
+
+.form-group textarea:focus+label,
+.form-group textarea:not(:placeholder-shown)+label,
+.form-group .filled {
+    top: -30px;
+    font-size: 20px;
+    color: #3c2c47;
+}
+
+.required {
+  color: #9B3434;
+  margin-left: 4px;
+  font-weight: bold;
+}
+
+.save-btn {
+    background-color: #419766;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 25px;
+    margin-right: 10px;
+    font-size: 15px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.save-btn:hover {
+    background-color: #358658;
+}
+
+.cancel-btn {
+    background-color: #c4a299;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 25px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.cancel-btn:hover {
+    background-color: #D4755C;
+}
+
+.edit-modal-btn {
+    background-color: #875D77;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    flex: 1;
+}
+
+.edit-modal-btn:hover {
+    background-color: #7E3262;
+    transform: translateY(-3px);
+}
+
+.delete-modal-btn {
+    background-color: #c4a299;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.delete-modal-btn:hover {
+    background-color: #9B3434;
+    transform: translateY(-3px);
+}
+
+.delete-modal-btn.cancel:hover {
+    background-color: #796560;
+    transform: translateY(-3px);
+}
+
+.purple-btn-close {
+    background-color: #3c2c47;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    min-width: 40%;
+    flex: 1;
+}
+
+.purple-btn-close:hover {
+    background-color: #4e3b61;
+    transform: translateY(-3px);
+}
+
+/* comfilm modal */
+.confirm-overlay-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6);
+    /* fundal gri transparent */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.confirm-modal {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+}
+
+.confirm-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 1.5rem;
+}
+
+.confirm-actions .red-btn {
+    background-color: #5c1f1f;
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+    font-size: 15px;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.red-btn:hover {
+    background-color: #573333;
+    transform: translateY(-3px);
+}
+
+.confirm-actions .purple-btn {
+    background-color: #4a2b6f;
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.close-button-modal {
+    position: absolute;
+    right: 24%;
+    border: none;
+    border-radius: 100%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    z-index: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #3c2c47;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.close-button-modal.right{
+    right: 33.1%;
+}
+
+.close-button-modal.small{
+    right: 34%;
+}
+
+.close-button-modal:hover {
+    background-color: #4e3b61;
+}
+
+.close-button-modal-text {
+    font-size: 25px;
+    padding-bottom: 5px;
+    padding-right: 1px;
+    color: white;
+}
+
+.custom-display-data {
+    gap: 5px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.styleIcons {
+    /* style={{ marginBottom: "auto", marginTop: 5 }} */
+    margin-bottom: auto;
+    margin-top: 5px;
+}

@@ -1,0 +1,41 @@
+version: '3.8'
+
+services:
+  adoptipet-db:
+    image: postgres:15.4
+    container_name: adoptipet-db
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    volumes:
+      - adoptipet_pgdata:/var/lib/postgresql/data
+    ports:
+      - "${POSTGRES_PORT}:5432"
+
+  backend:
+    build: ./adoptipet-backend
+    container_name: adoptipet-backend
+    environment:
+      SPRING_DATASOURCE_URL: ${SPRING_DATASOURCE_URL}
+      SPRING_DATASOURCE_USERNAME: ${SPRING_DATASOURCE_USERNAME}
+      SPRING_DATASOURCE_PASSWORD: ${SPRING_DATASOURCE_PASSWORD}
+    ports:
+      - "${BACKEND_PORT}:8080"
+    depends_on:
+      - adoptipet-db
+
+  frontend:
+    build: ./adoptipet-frontend
+    container_name: adoptipet-frontend
+    ports:
+      - "${FRONTEND_PORT}:5173"
+    volumes:
+      - ./adoptipet-frontend:/app
+      - /app/node_modules  # evită suprascrierea node_modules din container
+    depends_on:
+      - backend
+    command: npm run dev
+
+volumes:
+  adoptipet_pgdata:

@@ -1,0 +1,77 @@
+spring:
+  application:
+    name: AdoptiPet
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/adoptipet}
+    username: ${SPRING_DATASOURCE_USERNAME:postgres}
+    password: ${SPRING_DATASOURCE_PASSWORD:postgres}
+    driver-class-name: org.postgresql.Driver
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    validate-on-migrate: false
+    table: project_schema_version
+    baseline-version: 0
+    locations: classpath:db/migration
+  jpa:
+    properties:
+      hibernate:
+        default_schema: project
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        show-sql: true
+        ddl-auto: none
+    open-in-view: false
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${MAIL_USERNAME}        # ex: yourapp@gmail.com
+    password: ${MAIL_PASSWORD}        # Gmail App Password
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+vars:
+  security:
+    enable: true
+
+server:
+  port: 8080
+
+token:
+  ttl: 3600000
+  secret: ${JWT_SECRET}              # string random lung, min 32 caractere
+
+admin:
+  username: ${ADMIN_USERNAME:admin}
+  email: ${ADMIN_EMAIL:admin@admin.com}
+  password: ${ADMIN_PASSWORD:admin}
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+cloud:
+  aws:
+    credentials:
+      access-key: ${AWS_ACCESS_KEY}  # din AWS IAM
+      secret-key: ${AWS_SECRET_KEY}
+    region:
+      static: eu-north-1
+    stack:
+      auto: false
+
+aws:
+  s3:
+    bucket: ${AWS_S3_BUCKET}

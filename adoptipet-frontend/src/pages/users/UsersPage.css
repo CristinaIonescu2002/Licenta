@@ -1,0 +1,60 @@
+.info-btn {
+    background: none;
+    border: none;
+    color: #3c2c47;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.info-btn:hover {
+    color: #a4568d;
+}
+
+.info-btn:focus:not(:focus-visible) {
+    outline: none;
+    box-shadow: none;
+}
+
+
+.role-info-container {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: all 0.5s ease;
+    margin-top: 4px;
+}
+
+.role-info-container.visible {
+    max-height: 200px;
+    opacity: 1;
+}
+
+.role-info-list {
+    padding-left: 12px;
+    list-style: none;
+    font-size: 14px;
+    color: #444;
+    margin: -5px 0;
+}
+
+.role-info-list li {
+    padding: 4px 0;
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+}
+
+.role-id {
+    font-weight: bold;
+    color: #6a1b9a;
+    margin-right: 6px;
+}
+
+.role-name {
+    text-transform: uppercase;
+    font-weight: 500;
+}

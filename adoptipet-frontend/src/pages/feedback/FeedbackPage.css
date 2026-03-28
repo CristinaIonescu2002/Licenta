@@ -1,0 +1,35 @@
+.row-disabled {
+  opacity: 0.5;
+  pointer-events: auto;
+}
+
+.solved-modal-btn {
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.solved-modal-btn:hover {
+    transform: translateY(-3px);
+}
+
+.solved-modal-btn.green {
+    background-color: rgb(111, 158, 131);
+    color: white;
+}
+
+.solved-modal-btn.gray {
+    background-color: #c4a299;
+    color: white;
+}
+
+.solved-modal-btn.green:hover {
+    background-color: #358658;
+    color: white;
+    border-color: #358658;
+}
+
+.solved-modal-btn.gray:hover {
+    background-color: #D4755C;
+    color: white;
+    border-color: #D4755C;
+}

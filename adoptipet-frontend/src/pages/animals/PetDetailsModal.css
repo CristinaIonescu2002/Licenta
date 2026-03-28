@@ -1,0 +1,218 @@
+.pet-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.edit-btn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.media-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+  justify-content: center;
+}
+
+.media-item-wrapper {
+  position: relative;
+  display: inline-block;
+  align-content: center;
+  background: #faebd785;
+  /* margin: 10px; */
+}
+
+.delete-media-btn {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  background-color: rgba(155, 52, 52, 0.8);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 2px 8px;
+  font-size: 12px;
+  cursor: pointer;
+  z-index: 10;
+  transition: background-color 0.2s;
+}
+
+.delete-media-btn:hover {
+  background-color: rgba(155, 52, 52, 1);
+}
+
+
+.media-item {
+  cursor: pointer;
+  margin: 5px;
+  max-width: 120px;
+  max-height: 120px;
+  overflow: hidden;
+}
+
+.media-image,
+.media-video {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: transform 0.2s ease;
+}
+
+.media-item:hover .media-image,
+.media-item:hover .media-video {
+  transform: scale(1.05);
+}
+
+/* profile image */
+
+.profile-image-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  align-self: center;
+}
+
+.profile-image-text h3 {
+  margin: 0;
+}
+
+.profile-image-text p {
+  font-size: 14px;
+  color: #555;
+  margin-top: 4px;
+  text-align: center;
+}
+
+.profile-image {
+  width: 160px;
+  aspect-ratio: 300 / 370;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 1px solid #ccc;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.profile-image:hover {
+  transform: scale(1.03);
+}
+
+.empty-profile-image {
+  width: 160px;
+  aspect-ratio: 300 / 370;
+  object-fit: cover;
+  border-radius: 16px;
+  opacity: 0.5;
+  border: 1px dashed #aaa;
+}
+
+/* toggle button */
+.toggle-wrapper {
+  height: 60px;
+  position: relative;
+}
+
+.toggle-wrapper input[type="checkbox"] {
+  display: none;
+}
+
+.toggle-wrapper label {
+  display: block;
+  width: 100%;
+  height: 40px;
+  /* Tailwind gray-300 */
+  border-radius: 8px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  padding: 20px;
+  box-shadow: inset 0 0 3px rgba(0, 0, 0, 0.15);
+}
+
+.toggle-wrapper .switch {
+  width: 50%;
+  height: 40px;
+  background-color: #3c2c47;
+  color: white;
+  border-radius: 6px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  transition: background-color 0.3s ease;
+}
+
+.toggle-wrapper label::before,
+.toggle-wrapper label::after {
+  position: absolute;
+  width: 50%;
+  height: 40px;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: rgb(230, 228, 228);
+  font-size: 0.9rem;
+}
+
+.toggle-wrapper label::before {
+  content: attr(data-unchecked);
+  left: 0;
+  background-color: #fadcb6;
+}
+
+.toggle-wrapper label::after {
+  content: attr(data-unchecked);
+  right: 0;
+  background-color: #fadcb6;
+}
+
+.cropper-container-modal {
+  background-color: #fbcb93;
+}
+
+.cropper-container {
+  position: fixed;
+  top: 25%;
+  left: 20%;
+  width: 60%;
+  height: 60%;
+  background: transparent;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.cropper-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.modal-actions-cropper-container {
+  position: absolute;
+  bottom: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 1002;
+}

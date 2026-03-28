@@ -1,0 +1,34 @@
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+
+# Spring Boot - application config with secrets
+adoptipet-backend/src/main/resources/application.yml
+adoptipet-backend/src/main/resources/application.properties
+adoptipet-backend/target/classes/application.yml
+
+# Maven build output
+adoptipet-backend/target/
+
+# Node modules
+adoptipet-frontend/node_modules/
+
+# Frontend build
+adoptipet-frontend/dist/
+adoptipet-frontend/dist-ssr/
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.iws
+*.iml
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

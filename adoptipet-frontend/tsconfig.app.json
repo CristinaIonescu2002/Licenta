@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    /* Suport modern */
+    "target": "ESNext",
+    "module": "ESNext",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+
+    /* Modul de rezolutie modern pentru Vite */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "useDefineForClassFields": true,
+    "jsx": "react-jsx",
+    "isolatedModules": true,
+    "noEmit": true,
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+
+    /* Importuri fara bataie de cap */
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+
+    /* Linting & quality */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedSideEffectImports": true,
+    "skipLibCheck": true,
+
+    /* Aliasuri */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    }
+  },
+  "include": ["src"]
+}

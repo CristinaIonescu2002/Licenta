@@ -1,0 +1,152 @@
+body {
+    display: initial !important;
+    place-items: initial !important;
+    min-width: initial !important;
+    min-height: initial !important;
+}
+
+.shelter-profile-container {
+    background-color: #fff6ee;
+    min-height: calc(100vh - 80px);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 40px;
+    margin-top: 120px;
+    z-index: 1000;
+}
+
+.shelter-profile-box {
+    background-color: #FFDBAE;
+    border-radius: 30px;
+    padding: 10px 60px 10px 60px;
+    width: 50%;
+    height: 85%;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+    scroll-behavior: auto;
+}
+
+.shelter-main-profile-box {
+    display: flex;
+    padding-top: 2%;
+    padding-bottom: 1%;
+
+}
+
+.shelter-main-profile-box .left-box {
+    flex: 45%;
+}
+
+.shelter-profile-avatar {
+    width: 70%;
+    height: 70%;
+    justify-self: center;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.shelter-main-profile-box .right-box {
+    flex: 65%;
+    padding: 10px;
+}
+
+.shelter-profile-box h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #3c2c47;
+    justify-self: left;
+}
+
+.shelter-profile-field {
+    text-align: left;
+    margin-bottom: 16px;
+    opacity: 0.9;
+}
+
+.shelter-profile-field input.editable {
+    background-color: #FEFAF6 !important;
+    opacity: 1 !important;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    pointer-events: visible;
+}
+
+.shelter-profile-field input {
+    background-color: #f9f2e7;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+
+.shelter-profile-field label {
+    display: block;
+    font-size: 20px;
+    color: #3D365C;
+    margin-bottom: 6px;
+}
+
+.shelter-profile-field input {
+    width: 100%;
+    padding: 10px 16px;
+    border-radius: 20px;
+    border: none;
+    background-color: #fff;
+    font-size: 20px;
+}
+
+.shelter-profile-field textarea.editable {
+    background-color: #FEFAF6 !important;
+    opacity: 1 !important;
+    border: 1px solid #ccc;
+    pointer-events: auto;
+    cursor: text;
+}
+
+.shelter-profile-field textarea {
+    background-color: #f9f2e7;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.shelter-profile-field textarea {
+    width: 100%;
+    padding: 10px 16px;
+    border-radius: 20px;
+    border: none;
+    background-color: #fff;
+    font-size: 20px;
+}
+
+.shelter-profile-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.shelter-purple-btn {
+    background-color: #3c2c47;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-size: 20px;
+    flex: 1;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.shelter-purple-btn:hover {
+    background-color: #4e3b61;
+    transform: translateY(-3px);
+}

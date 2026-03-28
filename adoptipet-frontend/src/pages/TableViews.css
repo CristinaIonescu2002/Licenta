@@ -1,0 +1,127 @@
+.data-page-container {
+  background-color: #fff6ee;
+  min-height: calc(100vh - 100px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-top: 100px;
+  z-index: 1000;
+  padding: 60px 40px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  align-items: center;
+}
+
+.table-box {
+  background-color: #ffdbae;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  padding: 60px 100px;
+  width: 80%;
+  height: 97%;
+  justify-content: flex-start;
+  flex-direction: column;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid #3c2a4d;
+  margin-bottom: 2rem;
+  padding: 0.5rem;
+  width: 100%;
+}
+
+.search-image {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  width: 100%;
+  color: #3c2a4d;
+  padding-left: 10px;
+}
+
+.table {
+  width: 100%;
+  overflow-y: auto;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+  color: #3c2a4d;
+}
+
+.data-table th,
+.data-table td {
+  border: 1px solid #3c2a4d;
+  padding: 12px;
+  text-align: left;
+  background-color: #fffdf8;
+  word-break: normal;
+}
+
+.data-table th {
+  background-color: #f4c67a;
+}
+
+.data-table tbody tr:hover {
+  background-color: #8f77be;
+  transform: scale(1.01);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s ease-in-out;
+}
+
+.pagination {
+  margin-top: 30px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.pagination button {
+  background-color: #fffdf8;
+  border: 1px solid #3c2a4d;
+  color: #3c2a4d;
+  font-size: 16px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pagination button:hover {
+  background-color: #bbb2c5;
+}
+
+.pagination button.active {
+  background-color: #3c2a4d;
+  color: white;
+  font-weight: bold;
+}
+
+.no-data-box {
+  background-color: #ece9e9;
+  color: #3c2a4d;
+  padding: 40px 60px;
+  border-radius: 20px;
+  font-size: 20px;
+  font-weight: 500;
+  text-align: center;
+  width: 100%;
+  margin-top: 20px;
+}
